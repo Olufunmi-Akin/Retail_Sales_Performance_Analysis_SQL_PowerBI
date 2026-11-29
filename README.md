@@ -1,6 +1,6 @@
 # Sales Performance Analysis: F.M Stores
 
-*Tools Used:* Microsoft Excel • SQL • Microsoft Power BI • GitHub 
+**Tools Used:** Microsoft Excel • SQL • Microsoft Power BI • GitHub 
 
 ### Project Objective
 
