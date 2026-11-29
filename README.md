@@ -104,7 +104,7 @@ WHERE Product NOT IN (
 
 Interactive dashboard featuring dynamic filters and slicers across sales trends, product rankings, and regional performance: 
 
-* *Sales Overview*
+* **Sales Overview**
    
 ![image](https://github.com/user-attachments/assets/441123ea-3fe8-41b6-a1a8-3780405aca4c)
 
@@ -112,7 +112,7 @@ Interactive dashboard featuring dynamic filters and slicers across sales trends,
 
 ![image](https://github.com/user-attachments/assets/d6054c4a-4f08-40e8-b0b9-63336180958f)
 
-* *Top Products*
+* **Top Products**
 
 ![image](https://github.com/user-attachments/assets/c851d21c-0fce-4c21-a29c-b9acf316089c)
 
@@ -120,7 +120,7 @@ Interactive dashboard featuring dynamic filters and slicers across sales trends,
 
 ![image](https://github.com/user-attachments/assets/891d9062-c7c6-4c98-b550-154e0672e57a)
 
-* *Regional Breakdowns*
+* **Regional Breakdowns**
 
 ![image](https://github.com/user-attachments/assets/960d9911-a9fc-4398-8625-8262801b0c04)
 
@@ -128,7 +128,7 @@ Interactive dashboard featuring dynamic filters and slicers across sales trends,
 
 ![image](https://github.com/user-attachments/assets/a0812091-252d-4d46-8e31-f4dd871297ea)
 
-*Dashboard Highlight — Key Visuals*
+**Dashboard Highlight — Key Visuals**
 
 ![image](https://github.com/user-attachments/assets/b02f135e-a491-4e98-8ad2-d4a34609c615)
 
